@@ -1,0 +1,15 @@
+# EcoLens inference API
+# Keras 3 runs the existing .h5 weights on the PyTorch backend, so a full
+# TensorFlow install is not required for serving predictions.
+#
+# The Dockerfile installs the CPU-only PyTorch wheel first. The `torch>=2.2`
+# line below is satisfied by that install and avoids pulling the large CUDA
+# wheel on Linux.
+
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+pillow==10.4.0
+numpy==1.26.4
+keras==3.7.0
+torch>=2.2

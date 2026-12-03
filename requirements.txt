@@ -1,3 +1,4 @@
+# ── Legacy Streamlit app + training notebook ──────────────────────────────
 streamlit
 pandas
 plotly
@@ -7,9 +8,14 @@ seaborn
 Pillow
 tensorflow
 keras
-# live detection only
+
+# Live detection only
 opencv-python
 shap
 sklearn
 folium
 streamlit_folium
+
+# ── React site inference API ───────────────────────────────────────────────
+# The FastAPI service has its own smaller dependency set (no TensorFlow).
+# Install it with:  python -m pip install -r api/requirements.txt
